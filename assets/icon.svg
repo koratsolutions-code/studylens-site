@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!--
+    StudyLens — master icon (Material You squircle).
+    Edit this file as the source of truth; run generate_icons.py to
+    regenerate the PNG sizes (16, 48, 128).
+  -->
+  <defs>
+    <!-- Diagonal indigo gradient: lighter top-left, deeper bottom-right -->
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c7ff5"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <!-- Soft inner highlight on the top edge — gives the icon depth -->
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle background (22% corner radius matches Material You) -->
+  <rect x="0" y="0" width="128" height="128" rx="28" ry="28" fill="url(#bg)"/>
+  <rect x="0" y="0" width="128" height="128" rx="28" ry="28" fill="url(#shine)"/>
+
+  <!-- Yellow highlight bar: drawn BEFORE text lines so they appear on top -->
+  <rect x="22" y="56" width="74" height="16" rx="4" fill="#fde047" opacity="0.95"/>
+
+  <!-- Three white text lines, varied widths for visual rhythm -->
+  <rect x="28" y="36" width="60" height="7" rx="3.5" fill="#ffffff"/>
+  <rect x="28" y="60" width="68" height="8" rx="4"   fill="#ffffff"/>
+  <rect x="28" y="85" width="48" height="7" rx="3.5" fill="#ffffff"/>
+</svg>
