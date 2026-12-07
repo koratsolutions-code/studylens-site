@@ -102,12 +102,11 @@ footer a{color:var(--mute)}
 <script>
 (() => {
   'use strict';
-  // Store pages. EDGE_STORE stays empty until the Edge Add-ons listing is live;
-  // Edge users install from the Chrome Web Store meanwhile.
+  // Store pages. Edge users get the Edge Add-ons listing; everyone else the Chrome Web Store.
   const CWS_ID = 'hohgbckdkoocggkjjjpjnppnckfifepg';
   const EDGE_ID = 'dechkhcbmepbbplbjmncpfaghklbmhlb';
   const CWS_STORE = 'https://chromewebstore.google.com/detail/' + CWS_ID;
-  const EDGE_STORE = '';
+  const EDGE_STORE = 'https://microsoftedge.microsoft.com/addons/detail/' + EDGE_ID;
   const UTM = '?utm_source=studylens-site&utm_medium=share&utm_campaign=shared-list';
   const MAX_CODE = 200000;
   const MAX_SHOWN = 120;
