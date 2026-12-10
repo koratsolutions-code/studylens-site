@@ -9,7 +9,7 @@
 <link rel="alternate" hreflang="en" href="https://koratsolutions-code.github.io/studylens-site/">
 <link rel="alternate" hreflang="es" href="https://koratsolutions-code.github.io/studylens-site/es/">
 <link rel="alternate" hreflang="x-default" href="https://koratsolutions-code.github.io/studylens-site/">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon48.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/icon128.png">
 <meta name="theme-color" content="#fbf8f1">
 <meta property="og:type" content="website">
@@ -41,7 +41,7 @@ padding:0 .14em;margin:0 -.06em;border-radius:.3em .5em .4em .6em;box-decoration
 header.top{position:sticky;top:0;z-index:20;background:rgba(251,248,241,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:22px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:19px}
-.brand img{width:30px;height:30px}
+.brand img{width:34px;height:34px}
 nav.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
 nav.links a{color:var(--mute);text-decoration:none}
 nav.links a:hover{color:var(--ink)}
@@ -78,7 +78,7 @@ h1{font-size:clamp(38px,5.4vw,64px);line-height:1.08;margin:0 0 22px;text-wrap:b
 .wbar i:nth-child(1){background:#ff8a8a}.wbar i:nth-child(2){background:var(--yel)}.wbar i:nth-child(3){background:var(--grn)}
 .url{flex:1;margin-left:6px;font-size:12.5px;color:var(--mute);background:#fff;border:1px solid var(--line);border-radius:7px;padding:3px 10px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .badge{position:relative;display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:#fff;border:1.5px solid var(--ink)}
-.badge img{width:18px;height:18px}
+.badge img{width:22px;height:22px}
 .badge b{position:absolute;top:-8px;right:-10px;min-width:20px;height:18px;padding:0 5px;border-radius:9px;background:#e11d48;color:#fff;font:700 11px/18px system-ui;text-align:center;transition:transform .25s}
 .badge b.bump{transform:scale(1.3)}
 .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 14px;border-bottom:1px dashed var(--line);background:#fffdf8}
@@ -184,7 +184,7 @@ section{padding:72px 0}.note.n1{right:auto;left:8px}}
 .reveal{opacity:1;transform:none;transition:none}.btn,.sticky,.badge b{transition:none}}</style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href=""><img src="assets/icon.svg" alt="" width="30" height="30">StudyLens</a>
+<header class="top"><div class="wrap"><a class="brand" href=""><img src="assets/icon128.png" alt="" width="34" height="34">StudyLens</a>
 <nav class="links" aria-label="Sections"><a href="#how">How it works</a><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
 <a class="lang" href="es/" hreflang="es" lang="es">Español</a></div></header>
 <main>
@@ -197,7 +197,7 @@ section{padding:72px 0}.note.n1{right:auto;left:8px}}
 <div class="demo" id="demo" data-lists="[{&quot;id&quot;: &quot;bio&quot;, &quot;color&quot;: &quot;var(--grn)&quot;, &quot;words&quot;: [&quot;photosynthesis&quot;, &quot;chlorophyll&quot;, &quot;chloroplasts&quot;, &quot;carbon dioxide&quot;, &quot;glucose&quot;, &quot;oxygen&quot;, &quot;sunlight&quot;]}, {&quot;id&quot;: &quot;link&quot;, &quot;color&quot;: &quot;var(--yel)&quot;, &quot;words&quot;: [&quot;however&quot;, &quot;therefore&quot;, &quot;in addition&quot;, &quot;as a result&quot;, &quot;for example&quot;]}]" data-remove="Remove">
 <span class="note n1" aria-hidden="true">try it here</span>
 <div class="window">
-<div class="wbar"><i></i><i></i><i></i><span class="url">en.wikipedia.org/wiki/Photosynthesis</span><span class="badge" title="matches on this page"><img src="assets/icon.svg" alt=""><b aria-live="polite">0</b></span></div>
+<div class="wbar"><i></i><i></i><i></i><span class="url">en.wikipedia.org/wiki/Photosynthesis</span><span class="badge" title="matches on this page"><img src="assets/icon48.png" alt=""><b aria-live="polite">0</b></span></div>
 <div class="controls"><button type="button" class="chip" data-list="bio" aria-pressed="true" style="--c:var(--grn)"><i></i>Biology</button><button type="button" class="chip" data-list="link" aria-pressed="true" style="--c:var(--yel)"><i></i>Linking words</button><button type="button" class="chip focus" aria-pressed="false">Focus mode</button></div>
 <form class="addword"><input type="text" maxlength="40" placeholder="Add your own word, e.g. leaves" aria-label="Add your own word, e.g. leaves"><button type="submit">Add</button></form>
 <div class="mine"></div>
